@@ -1,0 +1,72 @@
+[
+  {
+    "file": "docs/start.md",
+    "title": "Start here",
+    "part": "Guide"
+  },
+  {
+    "file": "docs/01.md",
+    "title": "1. A brief introduction to clausal logic",
+    "part": "Part I · Logic and logic programming"
+  },
+  {
+    "file": "docs/02.md",
+    "title": "2. Clausal logic and resolution: theoretical backgrounds",
+    "part": "Part I · Logic and logic programming"
+  },
+  {
+    "file": "docs/03.md",
+    "title": "3. Logic Programming and Prolog",
+    "part": "Part I · Logic and logic programming"
+  },
+  {
+    "file": "docs/04.md",
+    "title": "4. Representing structured knowledge",
+    "part": "Part II · Structured knowledge"
+  },
+  {
+    "file": "docs/05.md",
+    "title": "5. Searching graphs",
+    "part": "Part II · Structured knowledge"
+  },
+  {
+    "file": "docs/06.md",
+    "title": "6. Informed search",
+    "part": "Part II · Structured knowledge"
+  },
+  {
+    "file": "docs/07.md",
+    "title": "7. Reasoning with natural language",
+    "part": "Part III · Advanced reasoning"
+  },
+  {
+    "file": "docs/08.md",
+    "title": "8. Reasoning with incomplete information",
+    "part": "Part III · Advanced reasoning"
+  },
+  {
+    "file": "docs/09.md",
+    "title": "9. Inductive reasoning",
+    "part": "Part III · Advanced reasoning"
+  },
+  {
+    "file": "docs/appendix-a.md",
+    "title": "Appendix A. A catalogue of useful predicates",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-b.md",
+    "title": "Appendix B. Two programs for logical conversion",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/appendix-c.md",
+    "title": "Appendix C. Practice keyed to the chapter sequence",
+    "part": "Appendices"
+  },
+  {
+    "file": "docs/review.md",
+    "title": "Cross-chapter review",
+    "part": "Guide"
+  }
+]

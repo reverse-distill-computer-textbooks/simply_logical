@@ -1,0 +1,16 @@
+# Chapter index
+
+- [Start here](docs/start.md)
+- [1. A brief introduction to clausal logic](docs/01.md)
+- [2. Clausal logic and resolution: theoretical backgrounds](docs/02.md)
+- [3. Logic Programming and Prolog](docs/03.md)
+- [4. Representing structured knowledge](docs/04.md)
+- [5. Searching graphs](docs/05.md)
+- [6. Informed search](docs/06.md)
+- [7. Reasoning with natural language](docs/07.md)
+- [8. Reasoning with incomplete information](docs/08.md)
+- [9. Inductive reasoning](docs/09.md)
+- [Appendix A. A catalogue of useful predicates](docs/appendix-a.md)
+- [Appendix B. Two programs for logical conversion](docs/appendix-b.md)
+- [Appendix C. Practice keyed to the chapter sequence](docs/appendix-c.md)
+- [Cross-chapter review](docs/review.md)
